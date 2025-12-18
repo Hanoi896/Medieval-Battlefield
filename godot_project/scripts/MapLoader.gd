@@ -9,7 +9,8 @@ extends Node
 # 맵 파일 경로 (프로젝트 외부의 '맵_정보' 폴더를 참조)
 # Godot 에디터 실행 기준 상대 경로입니다.
 # 실제 빌드 시에는 res:// 내부에 포함시키는 것이 좋습니다.
-const MAP_DIR_PATH = "res://../맵_정보/" 
+# 맵 파일 경로 (프로젝트 내부 'maps' 폴더)
+const MAP_DIR_PATH = "res://maps/" 
 
 # 맵 데이터를 로드하는 함수
 # @param file_name: 파일 이름 (예: "maps_50x50.json")
