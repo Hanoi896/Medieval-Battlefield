@@ -1,0 +1,19 @@
+{
+    "recommendations": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "njpwerner.autodocstring",
+        "yzhang.markdown-all-in-one",
+        "shd101wyy.markdown-preview-enhanced",
+        "eriklynd.json-tools",
+        "esbenp.prettier-vscode",
+        "usernamehw.errorlens",
+        "gruntfuggly.todo-tree",
+        "eamodio.gitlens",
+        "alefragnani.Bookmarks",
+        "ms-vscode.powershell",
+        "ms-ceintl.vscode-language-pack-ko",
+        "christian-kohler.path-intellisense",
+        "pkief.material-icon-theme"
+    ]
+}
